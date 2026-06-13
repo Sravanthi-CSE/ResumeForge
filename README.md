@@ -1,21 +1,54 @@
-# ResumeForge AI
+# 🚀 ResumeForge AI
 
-ResumeForge AI is a modern ATS-friendly Resume Builder that helps users create professional resumes with live preview, customizable templates, theme switching, ATS scoring, and export options.
+<div align="center">
 
-## Features
+### Professional ATS-Friendly Resume Builder
 
-* ATS-Friendly Resume Templates
-* Live Resume Preview
-* Multiple Professional Themes
-* Dynamic Resume Sections
-* ATS Score Analysis
-* Responsive Design
-* PDF Export
-* DOCX Export
-* Auto Save Functionality
-* Modern SaaS UI
+Build modern, recruiter-friendly resumes with live preview, customizable templates, ATS analysis, theme personalization, and export functionality.
 
-## Tech Stack
+</div>
+
+---
+
+## ✨ Features
+
+### 📄 Resume Building
+
+* Create professional resumes effortlessly
+* Dynamic resume sections
+* Real-time resume preview
+* Clean and modern layouts
+
+### 🎨 Templates & Themes
+
+* Multiple professional resume templates
+* Light and dark themes
+* Theme customization
+* Modern user interface
+
+### 📊 ATS Optimization
+
+* ATS score analysis
+* Resume completeness evaluation
+* Professional recommendations
+* Recruiter-friendly formatting
+
+### 📥 Export Options
+
+* PDF export
+* DOCX export
+* Print-ready formatting
+
+### 💾 Smart Functionality
+
+* Auto-save support
+* Local storage persistence
+* Responsive design
+* Fast and smooth user experience
+
+---
+
+## 🛠️ Tech Stack
 
 * React
 * TypeScript
@@ -24,26 +57,96 @@ ResumeForge AI is a modern ATS-friendly Resume Builder that helps users create p
 * HTML5
 * CSS3
 
-## Live Demo
+---
 
-Add your deployed application link here.
+## 📂 Project Structure
 
-## Screenshots
+```text
+ResumeForge/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── templates/
+│   ├── hooks/
+│   ├── utils/
+│   └── assets/
+├── package.json
+├── vite.config.ts
+└── README.md
+```
 
-Add screenshots of:
+---
 
-* Landing Page
-* Resume Builder
-* Resume Preview
-* Theme Switching
+## 🚀 Installation
 
-## Future Improvements
+Clone the repository:
+
+```bash
+git clone https://github.com/Sravanthi-CSE/ResumeForge.git
+```
+
+Navigate to the project:
+
+```bash
+cd ResumeForge
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## 🎯 Key Highlights
+
+* ATS-Friendly Resume Templates
+* Live Resume Preview
+* Multiple Themes
+* PDF Export
+* DOCX Export
+* Responsive Design
+* Modern SaaS-Inspired UI
+
+---
+
+## 🔮 Future Enhancements
 
 * AI Resume Suggestions
 * AI Professional Summary Generator
-* Resume Sharing Links
-* Cover Letter Generator
+* Cover Letter Builder
+* Resume Sharing
+* Cloud Storage Integration
+* Multi-Language Support
 
-## Author
+---
 
-Sravanthi Sadige
+## 👩‍💻 Author
+
+**Sravanthi Sadige**
+
+GitHub: https://github.com/Sravanthi-CSE
+
+LinkedIn: https://www.linkedin.com/in/sravanthi-sadige-264253369/
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a star.
+
+### Build Professional Resumes with ResumeForge AI
