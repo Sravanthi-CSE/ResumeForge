@@ -4,58 +4,75 @@
 
 ### Professional ATS-Friendly Resume Builder
 
-Build modern, recruiter-friendly resumes with live preview, customizable templates, ATS analysis, theme personalization, and export functionality.
+Build stunning, recruiter-ready resumes with live preview, professional templates, ATS analysis, theme customization, and export functionality.
+
+🌐 **Live Demo:** https://resumeforage-47c076.netlify.app/
+
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge\&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge\&logo=tailwindcss)
 
 </div>
 
 ---
 
-## ✨ Features
+## ✨ Overview
 
-### 📄 Resume Building
+ResumeForge AI is a modern web application designed to help students, freshers, and professionals create ATS-friendly resumes effortlessly.
 
-* Create professional resumes effortlessly
-* Dynamic resume sections
-* Real-time resume preview
-* Clean and modern layouts
+The platform provides real-time resume previews, multiple professional templates, customizable themes, ATS analysis, and export options to generate job-ready resumes within minutes.
+
+---
+
+## 🌟 Key Features
+
+### 📄 Professional Resume Builder
+
+* Dynamic Resume Creation
+* Real-Time Preview
+* Professional Resume Layouts
+* User-Friendly Interface
 
 ### 🎨 Templates & Themes
 
-* Multiple professional resume templates
-* Light and dark themes
-* Theme customization
-* Modern user interface
+* Multiple Resume Templates
+* Light & Dark Mode
+* Modern Theme Customization
+* Professional Design System
 
 ### 📊 ATS Optimization
 
-* ATS score analysis
-* Resume completeness evaluation
-* Professional recommendations
-* Recruiter-friendly formatting
+* ATS Score Analysis
+* Resume Completeness Check
+* Professional Recommendations
+* Recruiter-Friendly Formatting
 
 ### 📥 Export Options
 
-* PDF export
-* DOCX export
-* Print-ready formatting
+* PDF Export
+* DOCX Export
+* Print-Ready Resume Format
 
-### 💾 Smart Functionality
+### 💾 Smart Features
 
-* Auto-save support
-* Local storage persistence
-* Responsive design
-* Fast and smooth user experience
+* Auto Save
+* Local Storage Support
+* Responsive Design
+* Fast Performance
 
 ---
 
 ## 🛠️ Tech Stack
 
-* React
-* TypeScript
-* Vite
-* Tailwind CSS
-* HTML5
-* CSS3
+| Category         | Technologies          |
+| ---------------- | --------------------- |
+| Frontend         | React, TypeScript     |
+| Build Tool       | Vite                  |
+| Styling          | Tailwind CSS          |
+| State Management | React Hooks           |
+| Storage          | Local Storage         |
+| Export           | PDF & DOCX Generation |
 
 ---
 
@@ -78,33 +95,33 @@ ResumeForge/
 
 ---
 
-## 🚀 Installation
+## 🚀 Getting Started
 
-Clone the repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Sravanthi-CSE/ResumeForge.git
 ```
 
-Navigate to the project:
+### Navigate to Project
 
 ```bash
 cd ResumeForge
 ```
 
-Install dependencies:
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-Run the development server:
+### Run Development Server
 
 ```bash
 npm run dev
 ```
 
-Build for production:
+### Build for Production
 
 ```bash
 npm run build
@@ -112,15 +129,23 @@ npm run build
 
 ---
 
-## 🎯 Key Highlights
+## 🎯 Why ResumeForge AI?
 
-* ATS-Friendly Resume Templates
-* Live Resume Preview
-* Multiple Themes
-* PDF Export
-* DOCX Export
-* Responsive Design
-* Modern SaaS-Inspired UI
+✅ ATS-Friendly Resume Templates
+
+✅ Real-Time Resume Preview
+
+✅ Professional UI/UX
+
+✅ Multiple Resume Themes
+
+✅ PDF & DOCX Export
+
+✅ Responsive Across Devices
+
+✅ Modern SaaS-Inspired Design
+
+✅ Fast and Lightweight
 
 ---
 
@@ -129,9 +154,18 @@ npm run build
 * AI Resume Suggestions
 * AI Professional Summary Generator
 * Cover Letter Builder
-* Resume Sharing
-* Cloud Storage Integration
+* Resume Sharing Links
+* Cloud Backup Support
 * Multi-Language Support
+* Interview Preparation Tools
+
+---
+
+## 🌐 Live Application
+
+**ResumeForge AI**
+
+https://resumeforage-47c076.netlify.app/
 
 ---
 
@@ -147,6 +181,20 @@ LinkedIn: https://www.linkedin.com/in/sravanthi-sadige-264253369/
 
 ## ⭐ Support
 
-If you found this project useful, consider giving it a star.
+If you found this project useful:
 
-### Build Professional Resumes with ResumeForge AI
+⭐ Star the Repository
+
+🍴 Fork the Repository
+
+📢 Share with Others
+
+---
+
+<div align="center">
+
+### 💼 Build Professional Resumes with ResumeForge AI
+
+Designed & Developed by Sravanthi Sadige 🚀
+
+</div>
